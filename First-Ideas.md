@@ -16,15 +16,15 @@ As a busy Euro Money employee
 So that I can communicate with the right person
 I would like to be able to search for a fellow employee 
 
-As a busy employee
+As a blocked employee
 So that I can get the right person to help me
 I would like to know what skills my fellow employees have 
 
-As a busy Euro Money employee with a specific task I need help with
-So that I can comunicate with the correct people for my specific task
+As a bloked Euro Money employee 
+So that I can communicate with the correct people for my specific task
 I would like to be able to search fellow employees by their skills
 
 ```
 
-The application will be build on Angular using sematic UI for the front end. We will make either an node.js or sinatra back end for the purpose of deployment to server the page however we will mock up the content probably via json. We are going to deploy to Heroku as we have experience of this.
+The application will be build on Angular using sematic UI for the front end styling. We will make either an node.js or sinatra back end for the purpose of deployment to server the page however we will mock up the content probably via json. We are going to deploy to Heroku as we have experience of this.
 
