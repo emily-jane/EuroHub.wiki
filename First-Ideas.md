@@ -4,7 +4,7 @@ The team have discussed the possibility of creating an application for searching
 
 We like the idea of adding some sort of gamification the skills the employees have with a way to level up their skills through doing requested tasks but we may not have time to do this.
 
-##Sketch![](https://drive.google.com/file/d/1SUM0uVPrmqufWUTjaBFabU0qP46zuP6qNw.jpg)
+##Sketch![](https://goo.gl/photos/U83FiGn5oxZ66iw39.jpg)
 
 
 ##User Stories
